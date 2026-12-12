@@ -16,15 +16,13 @@ https://doi.org/10.1038/s41598-025-23123-7
 
 ## Analyses
 
-- [Historical QUAST results](08_quast/).
-- [Additional QUAST results](quast/).
+- [QUAST results for the published draft](quast/).
 - [Broad FastANI comparisons](fastANI/all_strains/README.md) and [publication-linked type-strain comparisons](fastANI/type-strains/README.md).
 - [Historical genome inventory](01_genome_assemblies/) and [PhaME records](04_phame/).
-- [CheckM comparator records](07_checkm/) (Xanthomonas-specific; not BA1120 quality evidence).
 
 ## Related assemblies
 
-The central assembly catalogue contains later Hybracter assemblies for NCPPB 4800 and NCPPB 4801 under [PRJNA1437147](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437147). See [assembly outputs](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/PRJNA1437147-agrobacterium). These are not assumed to be identical to the historical draft used in the species description.
+The central assembly catalogue contains later Hybracter assemblies for NCPPB 4800 and NCPPB 4801 under [PRJNA1437147](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437147). See [assembly outputs](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/PRJNA1437147-agrobacterium). Both later assemblies are classified as complete by Hybracter. See the [side-by-side assembly comparison](ASSEMBLY_HISTORY.md#comparison-of-published-and-later-assemblies). These are not assumed to be identical to the historical draft used in the species description.
 
 ## Related research resources
 
