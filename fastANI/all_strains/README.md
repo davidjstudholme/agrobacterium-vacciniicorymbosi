@@ -1,41 +1,7 @@
-# NCBI Datasets
+# Historical broad FastANI comparison
 
-https://www.ncbi.nlm.nih.gov/datasets
+[Repository overview](../../README.md) · [Publication guide](../../PUBLICATION_GUIDE.md)
 
-This zip archive contains an NCBI Datasets Data Package.
+The [retained pairwise output](serbian-versus-all-strains.fastANI.out) is byte-identical to the supplied historical output, with 8,773 five-column records across four query labels (B6, DA1, DAN6, NCPPB4602). The retained [matrix](serbian-versus-all-strains.fastANI.out.matrix) differs from the separately supplied matrix; do not assume they are interchangeable. Query labels are historical and do not identify the later assembly versions without independent provenance. The output preserves reported ANI and fragment counts; ANI alone does not establish completeness of comparison.
 
-NCBI Datasets Data Packages can include sequence, annotation and other data files, and metadata in one or more data report files.
-Data report files are in JSON Lines format.
-
----
-## FAQs
-### Where is the data I requested?
-
-Your data is in the subdirectory `ncbi_dataset/data/` contained within this zip archive.
-
-### I still can't find my data, can you help?
-
-We have identified a bug affecting Mac Safari users. When downloading data from the NCBI Datasets web interface, you may see only this README file after the download has completed (while other files appear to be missing).
-As a workaround to prevent this issue from recurring, we recommend disabling automatic zip archive extraction in Safari until Apple releases a bug fix.
-For more information, visit:
-https://www.ncbi.nlm.nih.gov/datasets/docs/reference-docs/mac-zip-bug/
-
-### How do I work with JSON Lines data reports?
-
-Visit our JSON Lines data report documentation page:
-https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/working-with-jsonl-data-reports/
-
-### What is NCBI Datasets?
-
-NCBI Datasets is a resource that lets you easily gather data from across NCBI databases. Find and download gene, transcript, protein and genome sequences, annotation and metadata.
-
-### Where can I find NCBI Datasets documentation?
-
-Visit the NCBI Datasets documentation pages:
-https://www.ncbi.nlm.nih.gov/datasets/docs/
-
----
-
-National Center for Biotechnology Information
-National Library of Medicine
-info@ncbi.nlm.nih.gov
+See [query list](query_list.txt) and [reference list](ref_list.txt). No existing analysis files have been replaced.

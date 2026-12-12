@@ -7,11 +7,20 @@ Isolation and characterization of Agrobacterium vacciniicorymbosi sp. nov.
 originating from crown galls in blueberry (Vaccinium corymbosum) in Serbia. _Sci Rep_ 15, 39295 (2025). 
 https://doi.org/10.1038/s41598-025-23123-7
 
+## Scientific documentation
+
+- [Publication guide and public sequence data](PUBLICATION_GUIDE.md)
+- [Published and post-publication assembly history](ASSEMBLY_HISTORY.md)
+- [Historical TYGS taxonomy assessment](TYGS_NOTES.md)
+- [Source-file and redundancy audit](INPUT_AUDIT.md)
+
 ## Analyses
 
 - [Historical QUAST results](08_quast/).
 - [Additional QUAST results](quast/).
-- [FastANI comparisons](fastANI/all_strains/README.md).
+- [Broad FastANI comparisons](fastANI/all_strains/README.md) and [publication-linked type-strain comparisons](fastANI/type-strains/README.md).
+- [Historical genome inventory](01_genome_assemblies/) and [PhaME records](04_phame/).
+- [CheckM comparator records](07_checkm/) (Xanthomonas-specific; not BA1120 quality evidence).
 
 ## Related assemblies
 
