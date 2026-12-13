@@ -27,3 +27,12 @@ The central assembly catalogue contains later Hybracter assemblies for NCPPB 480
 ## Related research resources
 
 See the [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes) for assembly provenance, public accession reconciliation and selection evidence, and its [companion repository index](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/RELATED_REPOSITORIES.md). Shared strains or projects do not establish sequence identity between assembly versions.
+
+## Exeter sequencing QC
+
+[Exeter project 12037](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/exeter-12037-12297) reports the following values for numeric labels matching the later sequencing project. The links are provisional. The reports alone cannot tie a read set to a specific deposited assembly or to the original species description.
+
+| NCPPB number | Raw Illumina R1 (million) | Q30 bases after filtering (%) | Nanopore yield (Mb) | Read N50 (bp) |
+| --- | ---: | ---: | ---: | ---: |
+| 4800 | 10.0 | 97.7 | 1626 | 6161 |
+| 4801 | 12.6 | 97.7 | 1680 | 7343 |
