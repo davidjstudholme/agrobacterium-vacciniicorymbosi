@@ -36,3 +36,7 @@ See the [central bacterial genome assembly catalogue](https://github.com/davidjs
 | --- | ---: | ---: | ---: | ---: |
 | 4800 | 10.0 | 97.7 | 1626 | 6161 |
 | 4801 | 12.6 | 97.7 | 1680 | 7343 |
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
